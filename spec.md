@@ -1348,11 +1348,11 @@ The second part of the file transfer request is the file type. This is simply a
 number that identifies the type of file. for example, tox.h defines the file
 type 0 as being a normal file and type 1 as being an avatar meaning the Tox
 client should use that file as an avatar. The file type does not effect in any
-way how the file is transfered or the behavior of the file transfer. It is set
+way how the file is transferred or the behavior of the file transfer. It is set
 by the Tox client that creates the file transfers and send to the friend
 untouched.
 
-The file size indicates the total size of the file that will be transfered. A
+The file size indicates the total size of the file that will be transferred. A
 file size of `UINT64_MAX` (maximum value in a `uint64_t`) means that the size
 of the file is undetermined or unknown. For example if someone wanted to use
 Tox file transfers to stream data they would set the file size to `UINT64_MAX`.
